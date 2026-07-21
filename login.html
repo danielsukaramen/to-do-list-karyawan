@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Corporate To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <main class="main-content">
+        <div class="login-container">
+          <h1>Corporate Login</h1>
+          <div class="option-group">
+            <label for="username">Username:</label>
+            <input
+              type="text"
+              id="username"
+              placeholder="Enter your username"
+            />
+          </div>
+          <div class="option-group">
+            <label for="password">Password:</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter your password"
+            />
+          </div>
+          <button id="login-btn">Login</button>
+          <p id="login-error" class="error-message"></p>
+        </div>
+      </main>
+    </div>
+
+    <script src="user-data.js"></script>
+    <script src="login.js"></script>
+  </body>
+</html>
